@@ -79,7 +79,6 @@ It does **not** ship code — it's pure instructions for the model.
 ## Credits
 
 - [mflux](https://github.com/filipstrand/mflux) by @filipstrand — does all the actual image generation.
-- [claude-polly-skill](https://github.com/cmak34/claude-polly-skill) — structural reference.
 
 ## License
 
